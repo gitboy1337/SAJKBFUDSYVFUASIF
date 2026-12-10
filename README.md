@@ -1,0 +1,2 @@
+# SAJKBFUDSYVFUASIF
+ГОВНОСОС
